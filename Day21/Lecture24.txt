@@ -1,0 +1,80 @@
+Inner list or nested list
+
+- The Process of Defining One List inside of another list is called inner OR Nested List
+- Syntax: listobj=[val1,val2... [val11,val12,...val1n],[val21,val22,...val2n], val-n]
+  Here val1, val2.....val-n are called outer list elements
+  Here val11, val12....val1n are called One inner elements
+  here val21, val22....val2n are called another inner Elements
+- On inner list, we can perform both indexing and slicing operations
+- on inner list, we can apply all types of pre-defined fucntions of list
+
+
+
+
+
+
+My requirement is to store 
+   sno, sname, list of 3 sub internal marks , list of 3 sub external marks, cname
+
+   lst=[10,"RS", 17, 18, 15, 78, 76, 79, "OUCET"]
+   lst=[10,"RS", [17, 18, 15], [78, 76, 79], "OUCET"]
+
+
+MATRIX
+
+[ [10,20,30]
+  [40,50,60]
+  [70,80,90] ]
+
+
+
+
+
+
+========================= Tuple ===========
+
+) Real time implementation or purpose of tuple is that " to store constant values"
+) to store tuple values, we use braces () and values are separated by comma.
+) Syntax : tplobj=(val1,val2,....val-n)
+)
+
+Properties 
+The text extracted from the image is as follows:
+
+> `tuple` is one of the Pre-Defined Class and Treated as List Data Type.  
+> The purpose of `tuple` data type is that "To Store Multiple Values of Same Type OR Different Type Or the Both the Types with Unique and Duplicate Values in Single Object. In other words `tuple` used for storing Constant Values of Multiple Values of Same Type OR Different Type Or the Both the Types with Unique and Duplicate Values in Single Object.  
+> To store the Elements OR Values in the object of `tuple`, we use braces `()` and the Values separated by comma.  
+> On the object of `tuple`, we can perform Both Indexing and Slicing Operations.  
+> An object of `tuple` belongs to IMMUTABLE because `tuple` object does not allows us to perform Item Assignment.  
+> An Object of `tuple` maintains Insertion Order.  
+> In Python Programming, we can create Two Types of `tuple` objects. They are  
+> 1) Empty tuple  
+> 2) Non-Empty tuple
+
+Here is the extracted text from the image:
+
+---
+
+1) **Empty tuple**
+   - An Empty tuple is one which does not contain any Elements and whose length is 0.
+   - Syntax:  
+     `varname=()`  
+     (OR)  
+     `varname=tuple()`
+
+2) **Non-Empty tuple**
+   - A Non-Empty tuple is one which contains Elements and whose length is >0.
+   - Syntax:  
+     `varname=(Val1,Val2,.....,Val-n)`  
+     OR  
+     `varname=tuple(object)`  
+     OR  
+     `varname=Val1,Val2,.....,Val-n`  
+     OR  
+     `varname=(Val1,)`
+
+NOTE: The functionality of tuple is exactly similar to list, but an object an object list belongs to mutable where an object of tuple belongs to immutable .
+
+- tuple has two function 
+) count 
+) index

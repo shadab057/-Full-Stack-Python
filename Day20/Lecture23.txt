@@ -1,0 +1,55 @@
+7) enumerate()
+- This function is used for obtaining index and value entries for every element of iterable object(contains more than one value)
+- syntax: enumerate(value)
+
+8) copy()
+- This function is used for copying the content of One List Object to another list Object(it implements shallow copy).
+
+
+Types of Techniques in Python
+
+- In Python Programming, we have 2 types of copy techniques. ther are 
+
+1. shallow copy 
+2. deep copy
+
+== shallow copy 
+- The Properties of shallow copy are
+a) The initial content of both the objects are same.
+b) The memory address of both the objects are different .
+c) The modification are independent (Whatever the changes we do on one object, those changes are not reflection to another object bcz memory address are different)
+- To implement shallow copy, we use copy()
+syntax: Object2=object1.copy()
+
+
+== Deep copy 
+- The Properties of shallow copy are
+a) The initial content of both the objects are same.
+b) The memory address of both the objects are same .
+c) The modification are dependent (Whatever the changes we do on one object, those changes are reflection to another object bcz memory address are same)
+- To implement Deep Copy, we use Assignment Operator (=).
+
+Syntax: object2 = object1
+
+
+9) count()
+- This Function is used for Counting Number of Occurence of specified value.
+- if the specified value does not exist then we get 0.
+Syntax: listobj.count(value)
+
+
+10) reverse()
+- This function is used for reversing the elements(front elements become back elements and vice-versa) of listobject and Reversed Elements placed in same listobj itself.
+Syntax: listobj.reverse()
+
+11) short()  **** Imp
+Syntax1: listobj.sort()  --- Gives the list data in ascending order (by default reverse )
+Syntax2: listobj.sort(reverse=False) --- Gives the list datta in ascnding order
+Syntax3: listobj.soort(reverse=True)  --- Gives the list data in descending order
+
+12) extent()
+- This fuction is used for merging the content of two list object
+- here the content of listobj2  is merged with listobj1 .
+
+Syntax: lstobj1.extent(lstobj2)
+Syntax2: lstobj1=lstobj1+lstobj2+.....lstobj-net
